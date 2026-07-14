@@ -1,0 +1,64 @@
+[33mcommit daece3b32a60e4d227750c73028c998820bc4087[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: Robinkumar123 <kr0040507@gmail.com>
+Date:   Tue Jul 14 08:57:11 2026 +0530
+
+    first commit
+
+ .gitignore                           |    5 [32m+[m
+ README.md                            |   58 [32m+[m
+ index.html                           |   16 [32m+[m
+ package-lock.json                    | 1946 [32m++++++++++++++++++++++++++++++++++[m
+ package.json                         |   29 [32m+[m
+ public/images/blue1.webp             |  Bin [31m0[m -> [32m39918[m bytes
+ public/images/blue2.jpg              |  Bin [31m0[m -> [32m166788[m bytes
+ public/images/cap1.avif              |  Bin [31m0[m -> [32m7666[m bytes
+ public/images/cap2.avif              |  Bin [31m0[m -> [32m16653[m bytes
+ public/images/cap3.avif              |  Bin [31m0[m -> [32m17996[m bytes
+ public/images/cargo1.jpg             |  Bin [31m0[m -> [32m846772[m bytes
+ public/images/cargo2.webp            |  Bin [31m0[m -> [32m215898[m bytes
+ public/images/cargo3.avif            |  Bin [31m0[m -> [32m69951[m bytes
+ public/images/cross1.avif            |  Bin [31m0[m -> [32m60013[m bytes
+ public/images/cross2.webp            |  Bin [31m0[m -> [32m49102[m bytes
+ public/images/cross3.jpg             |  Bin [31m0[m -> [32m197459[m bytes
+ public/images/jacket1.jpg            |  Bin [31m0[m -> [32m87086[m bytes
+ public/images/jacket2.webp           |  Bin [31m0[m -> [32m8440[m bytes
+ public/images/jacket3.webp           |  Bin [31m0[m -> [32m26864[m bytes
+ public/images/nimbus1.jpg            |  Bin [31m0[m -> [32m87919[m bytes
+ public/images/nimbus2.webp           |  Bin [31m0[m -> [32m13318[m bytes
+ public/images/t1.avif                |  Bin [31m0[m -> [32m18995[m bytes
+ public/images/t2.avif                |  Bin [31m0[m -> [32m13966[m bytes
+ public/images/t3.avif                |  Bin [31m0[m -> [32m15293[m bytes
+ public/images/zip1.jpg               |  Bin [31m0[m -> [32m157487[m bytes
+ public/images/zip2.webp              |  Bin [31m0[m -> [32m15476[m bytes
+ public/images/zip3.avif              |  Bin [31m0[m -> [32m21167[m bytes
+ src/App.tsx                          |   48 [32m+[m
+ src/components/Footer.tsx            |   56 [32m+[m
+ src/components/LiveNotifications.tsx |   48 [32m+[m
+ src/components/Navbar.tsx            |   94 [32m++[m
+ src/components/ProductCard.tsx       |   71 [32m++[m
+ src/components/RatingStars.tsx       |   20 [32m+[m
+ src/components/VaultDial.tsx         |   89 [32m++[m
+ src/context/CartContext.tsx          |   87 [32m++[m
+ src/context/WishlistContext.tsx      |   43 [32m+[m
+ src/data/products.ts                 |  213 [32m++++[m
+ src/hooks/useCountdown.ts            |   35 [32m+[m
+ src/hooks/useLiveStock.ts            |   42 [32m+[m
+ src/hooks/useLiveViewers.ts          |   28 [32m+[m
+ src/hooks/useNotificationFeed.ts     |   46 [32m+[m
+ src/index.css                        |  886 [32m++++++++++++++++[m
+ src/main.tsx                         |   20 [32m+[m
+ src/pages/Cart.tsx                   |  141 [32m+++[m
+ src/pages/Checkout.tsx               |  233 [32m++++[m
+ src/pages/Home.tsx                   |  207 [32m++++[m
+ src/pages/Login.tsx                  |   50 [32m+[m
+ src/pages/NotFound.tsx               |   17 [32m+[m
+ src/pages/OrderConfirmation.tsx      |  101 [32m++[m
+ src/pages/ProductDetail.tsx          |  274 [32m+++++[m
+ src/pages/Register.tsx               |   53 [32m+[m
+ src/pages/Shop.tsx                   |  157 [32m+++[m
+ src/pages/Wishlist.tsx               |   42 [32m+[m
+ src/types/index.ts                   |   42 [32m+[m
+ src/vite-env.d.ts                    |    1 [32m+[m
+ tsconfig.json                        |   20 [32m+[m
+ vite.config.ts                       |    6 [32m+[m
+ 57 files changed, 5224 insertions(+)

@@ -18,7 +18,7 @@ export const products: Product[] = [
     price: 189,
     originalPrice: 220,
     colorway: 'Blueprint / Safety Orange',
-    images: [img('sneakers,running-shoe', 101), "/images/nimbus1.jpg","/images/nimbus2.webp"],
+    images: ["/images/nimbus3.webp", "/images/nimbus1.jpg","/images/nimbus2.webp"],
     sizes: ['UK 6', 'UK 7', 'UK 8', 'UK 9', 'UK 10', 'UK 11'],
     stock: { 'UK 6': 3, 'UK 7': 5, 'UK 8': 2, 'UK 9': 0, 'UK 10': 4, 'UK 11': 1 },
     description:
@@ -32,12 +32,12 @@ export const products: Product[] = [
   },
   {
     id: 'vlt-002',
-    name: 'Ferro High',
+    name: 'sneakers',
     brand: 'Ferro Supply Co.',
     category: 'sneakers',
     price: 149,
     colorway: 'Steel Grey',
-    images: [img('sneakers,high-top', 104), img('sneakers,high-top', 105), img('sneakers,high-top', 106)],
+    images: ["/images/s1.avif","/images/s2.avif","/images/s4.avif",],
     sizes: ['UK 6', 'UK 7', 'UK 8', 'UK 9', 'UK 10'],
     stock: { 'UK 6': 6, 'UK 7': 8, 'UK 8': 7, 'UK 9': 5, 'UK 10': 6 },
     description:
